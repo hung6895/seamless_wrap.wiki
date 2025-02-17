@@ -32,6 +32,7 @@ Company Size: {company_size}
 Company Revenue{company_revenue}
 
 6. Publish
+![image](https://github.com/user-attachments/assets/0c145d16-0a25-4d18-8c6b-0ae661336900)
 
 
 
