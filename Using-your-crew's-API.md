@@ -1,3 +1,4 @@
+
 # Using Your Crew as an API in AIxBlock
 
 ## Turn Your Crew into an API in Seconds
@@ -36,11 +37,10 @@ Use this endpoint to programmatically discover the inputs required for your crew
 GET /inputs
 Host: {your_base_url}
 Authorization: Bearer {your_token}
-Example Response:
+```
 
-json
-Copy
-Edit
+**Example Response:**
+```json
 {
   "required_inputs": [
     "lead_name",
@@ -50,18 +50,20 @@ Edit
     "company_revenue"
   ]
 }
-🚀 Kickoff Endpoint
+```
+
+---
+
+### 🚀 Kickoff Endpoint
+
 This endpoint initiates a crew's execution.
 
-Required Parameters:
+**Required Parameters:**
+- **`message`**: A dictionary containing the expected input attributes.
+- **`crewWebhookUrl`**: A callback URL to receive the execution result.
 
-message: A dictionary containing the expected input attributes.
-crewWebhookUrl: A callback URL to receive the execution result.
-Example Request:
-
-http
-Copy
-Edit
+**Example Request:**
+```http
 POST /api/v1/execute/result
 Host: {your_base_url}
 Authorization: Bearer {your_token}
@@ -77,22 +79,23 @@ Content-Type: application/json
   },
   "crewWebhookUrl": "https://yourapp.com/webhook"
 }
-Example Response:
+```
 
-json
-Copy
-Edit
+**Example Response:**
+```json
 {
   "task_id": "123e4567-e89b-12d3-a456-426614174000"
 }
-🌐 Webhook Response
-Once the crew execution completes, the provided crewWebhookUrl will receive the result.
+```
 
-Example Webhook Payload:
+---
 
-json
-Copy
-Edit
+## 🌐 Webhook Response
+
+Once the crew execution completes, the provided `crewWebhookUrl` will receive the result.
+
+**Example Webhook Payload:**
+```json
 {
   "task_id": "123e4567-e89b-12d3-a456-426614174000",
   "status": "completed",
@@ -101,8 +104,16 @@ Edit
     "confidence": "85%"
   }
 }
-🛠️ Troubleshooting
-Invalid Token: Ensure you are using the correct Authorization token.
-Missing Inputs: Call the /inputs endpoint to verify required inputs.
-Webhook Not Triggered: Check the availability and correctness of the crewWebhookUrl.
+```
+
+---
+
+## 🛠️ Troubleshooting
+
+- **Invalid Token**: Ensure you are using the correct `Authorization` token.
+- **Missing Inputs**: Call the `/inputs` endpoint to verify required inputs.
+- **Webhook Not Triggered**: Check the availability and correctness of the `crewWebhookUrl`.
+
+---
+
 With these simple steps, your crew becomes a fully operational API within seconds. Happy integrating! 🚀
