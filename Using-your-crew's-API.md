@@ -34,17 +34,17 @@ This endpoint initiates a crew's execution.
 
 **Example Request:**
 ```http
-POST /api/v1/execute/result
+POST /api/v1/execute/result/67b3528b083215c62761b...
 Host: {your_base_url}
-Authorization: Bearer {your_token}
-Content-Type: application/json
-
-{
-    "message": {
-        "lead_name":"example_value", "lead_title":"example_value", "company_name":"example_value", "linkedIn":"example_value", "company_size":"example_value", "company_revenue": "example_value"
-    },
+Input type FormData
+Eg.    "lead_name": "example_value",
+    "lead_title": "example_value",
+    "company_name": "example_value",
+    "linkedIn": "example_value",
+    "company_size": "example_value",
+    "company_revenue": "example_value",
     "webhook": "example_value"
-}
+
 ```
 
 
@@ -67,6 +67,7 @@ Once the crew execution completes, the provided `webhook` will receive the resul
 - **Invalid Token**: Ensure you are using the correct `Authorization` token.
 - **Missing Inputs**: Call the `/inputs` endpoint to verify required inputs.
 - **Webhook Not Triggered**: Check the availability and correctness of the `webhook `.
+- **Crew may take minutes to complete their tasks**: take some coffee and come back later.
 
 ---
 
