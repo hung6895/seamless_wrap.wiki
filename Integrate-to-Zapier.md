@@ -13,7 +13,8 @@ This guide will walk you through the process of converting your crew into an API
 
 Here's a simple example of how the workflow will operate:
 
-Zapier 1(Zapier Trigger)-> input -> AIxBlock crew -> output ( via webhook) -> Zapier 2 (Zapier Receiver)
+- The first Zapier(Zapier Trigger) assign task input to AIxBlock crew 
+- AIxBlock crew return task output via webhook to the second Zapier (Zapier Receiver)
 More details:
 
 **Google Forms (Trigger/Input)** → **Zapier Trigger (Trigger/Input)** → **Crew Scoring Lead (Task/Output)** → **Zapier Receiver (Webhook/Output)** → **Google Mail (Send Email/Output)**
