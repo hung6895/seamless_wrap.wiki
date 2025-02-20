@@ -65,16 +65,17 @@ More details:
 ### 4.3 Map Variables from Google Form
 
 1. Map the form fields to the request body as follows:
-    - **lead_name** → `What is your name`
-    - **lead_title** → `What is your title`
-    - **company_size** → `What is the size of your company`
-    - **company_name** → `What is your company name`
-    - **annual_revenue** → `What is your company annual revenue`
+    - **lead_name** → `What is your name?`
+    - **lead_title** → `What is your job title?`
+    - **company_size** → `What is the size of your company?`
+    - **company_name** → `What is the name of your company?`
+    - **annual_revenue** → `What is your company size?`
     - **linkedin** → `What is your LinkedIn`
 
    Use the corresponding fields from the Google Form's dynamic data, as shown in the Zapier interface.
 
-![Variable Mapping](https://github.com/user-attachments/assets/a44840c9-f511-47f7-93c0-fd0c3def2443)
+![image](https://github.com/user-attachments/assets/74b72281-d4cf-4c40-861d-0ca0a34a8fe3)
+
 
 ---
 
