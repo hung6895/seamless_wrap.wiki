@@ -26,8 +26,9 @@ Your crew functions as an API and can be accessed via two primary REST endpoints
 ## Endpoint Details
 ### 🚀 Execute Endpoint
 
-This endpoint initiates a crew's execution.
-![image](https://github.com/user-attachments/assets/ff987e4a-c626-43e9-ba1d-d83075b3b55f)
+This endpoint initiates a crew's execution. Here is the sample
+<img width="869" alt="Screenshot 2025-02-21 at 15 45 25" src="https://github.com/user-attachments/assets/d7abeba7-094d-49f7-84d5-ace8a40415d0" />
+
 
 
 ## 🌐 Webhook Response
