@@ -27,25 +27,7 @@ Your crew functions as an API and can be accessed via two primary REST endpoints
 ### 🚀 Execute Endpoint
 
 This endpoint initiates a crew's execution.
-
-**Required Parameters:**
-- **`message`**: A dictionary containing the expected input attributes.
-- **`crewWebhookUrl`**: A callback URL to receive the execution result.
-
-**Example Request:**
-```http
-POST /api/v1/execute/result/67b3528b083215c62761b...
-Host: {your_base_url}
-Input type FormData
-Eg.    "lead_name": "example_value",
-    "lead_title": "example_value",
-    "company_name": "example_value",
-    "linkedIn": "example_value",
-    "company_size": "example_value",
-    "company_revenue": "example_value",
-    "webhook": "example_value"
-
-```
+![image](https://github.com/user-attachments/assets/ff987e4a-c626-43e9-ba1d-d83075b3b55f)
 
 
 ## 🌐 Webhook Response
