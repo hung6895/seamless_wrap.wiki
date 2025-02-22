@@ -97,8 +97,9 @@ Once you've completed the setup:
 1. Submit a test response via **Google Forms**.
 2. Confirm that the **crew processes the lead scoring task**.
 3. Verify that the **email is sent correctly via Google Mail**.
+If everything is working correctly, you should see a confirmation flow that displays the number of successfully sent emails(3).
 
-If everything works, you should see a successful flow like this:
+![image](https://github.com/user-attachments/assets/f9518ee7-f3f0-4590-9c15-7c8f068b426e)
 
 ### 🎉 Workflow Success!
 
