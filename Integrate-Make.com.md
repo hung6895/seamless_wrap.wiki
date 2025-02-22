@@ -58,7 +58,7 @@ We need to submit the test data to the Make Webhook Receiver.
 ## 3. Set Up Trigger Scenario
 
 1. Open [Google Forms](https://forms.google.com/).
-2. Create a form with the necessary fields (e.g., name, email, lead score).
+2. Create a form with the necessary fields.
 3. Submit a test response to verify the integration later.
 
 ### 3.1 Add Google Forms Trigger
