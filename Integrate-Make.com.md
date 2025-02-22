@@ -7,9 +7,6 @@ This guide will walk you through the process of converting your crew into an API
 ### Built Your Crew
 Make sure you have [built your crew](https://github.com/hung6895/seamless_wrap/wiki/Using-your-crew's-API) and [deployed it on AIxBlock](https://github.com/hung6895/seamless_wrap/wiki/Using-your-crew's-API).
 
-### API Access
-Once your crew is live, you will receive a **Base URL** and a **Token**—these are essential for accessing your crew's API.
-
 ---
 
 ## 1. Example Workflow
