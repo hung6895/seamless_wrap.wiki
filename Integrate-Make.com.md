@@ -106,5 +106,3 @@ If everything works, you should see a successful flow like this:
 ### 🎉 Workflow Success!
 
 Congratulations! 🎉 Your crew is now integrated with **Make**, enabling automated workflows with ease.
-
-![Workflow Success](https://github.com/user-attachments/assets/ba01b02b-de38-4be8-9bee-1b8247536ba7)
